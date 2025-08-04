@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#root {
+    min-height: 100vh;
+}
+
+@font-face {
+    font-family: 'Gotham';
+    src: url('./fonts/gotham_light.otf') format('opentype');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham_Bold';
+    src: url('./fonts/gotham_bold.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+.text-gotham {
+    font-family: 'Gotham';
+}
+
+.text-gotham-bold{
+    font-family: "Gotham_Bold";
+}
